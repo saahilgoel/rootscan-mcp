@@ -6,7 +6,7 @@
   "version": "0.1.0",
   "websiteUrl": "https://rootscan.ai/mcp",
   "repository": {
-    "url": "https://github.com/rootscan-ai/rootscan-mcp",
+    "url": "https://github.com/saahilgoel/rootscan-mcp",
     "source": "github"
   },
   "remotes": [

@@ -104,4 +104,4 @@ The proxy forwards JSON-RPC messages between your client and mcp.rootscan.ai and
 
 ## License
 
-MIT. See [LICENSE](./LICENSE). Learn more at https://rootscan.ai/mcp.
+MIT. See [LICENSE](./LICENSE). Source: https://github.com/saahilgoel/rootscan-mcp. Learn more at https://rootscan.ai/mcp.

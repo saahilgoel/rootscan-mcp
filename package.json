@@ -8,9 +8,9 @@
   "bin": { "rootscan-mcp": "./bin/rootscan-mcp.mjs" },
   "engines": { "node": ">=18" },
   "files": ["bin", "server.json", "README.md", "LICENSE"],
-  "repository": { "type": "git", "url": "git+https://github.com/rootscan-ai/rootscan-mcp.git" },
+  "repository": { "type": "git", "url": "git+https://github.com/saahilgoel/rootscan-mcp.git" },
   "homepage": "https://rootscan.ai/mcp",
-  "bugs": { "url": "https://github.com/rootscan-ai/rootscan-mcp/issues" },
+  "bugs": { "url": "https://github.com/saahilgoel/rootscan-mcp/issues" },
   "keywords": ["mcp", "mcp-server", "security", "pentest", "website-security", "rootscan"],
   "scripts": { "test": "node --test" }
 }
