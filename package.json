@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "stdio proxy to the hosted Rootscan free website security check MCP server (https://mcp.rootscan.ai/mcp)",
   "license": "MIT",
-  "mcpName": "ai.rootscan/site-check",
+  "mcpName": "io.github.saahilgoel/rootscan-mcp",
   "type": "module",
   "bin": { "rootscan-mcp": "./bin/rootscan-mcp.mjs" },
   "engines": { "node": ">=18" },

@@ -105,3 +105,9 @@ The proxy forwards JSON-RPC messages between your client and mcp.rootscan.ai and
 ## License
 
 MIT. See [LICENSE](./LICENSE). Source: https://github.com/saahilgoel/rootscan-mcp. Learn more at https://rootscan.ai/mcp.
+
+## Glama
+
+[![saahilgoel/rootscan-mcp MCP server](https://glama.ai/mcp/servers/saahilgoel/rootscan-mcp/badges/score.svg)](https://glama.ai/mcp/servers/saahilgoel/rootscan-mcp)
+
+Listed on [Glama](https://glama.ai/mcp/servers/saahilgoel/rootscan-mcp).
