@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.rootscan/site-check",
+  "title": "Rootscan Site Check",
+  "description": "Free passive website security check for AI assistants: grade, findings and copy-paste fixes.",
+  "version": "0.1.0",
+  "websiteUrl": "https://rootscan.ai/mcp",
+  "repository": {
+    "url": "https://github.com/rootscan-ai/rootscan-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.rootscan.ai/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "rootscan-mcp",
+      "version": "0.1.0",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        {
+          "name": "ROOTSCAN_MCP_URL",
+          "description": "Override the Rootscan MCP endpoint URL (optional).",
+          "isRequired": false
+        }
+      ]
+    }
+  ]
+}
