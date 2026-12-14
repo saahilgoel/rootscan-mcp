@@ -1,4 +1,6 @@
-# rootscan-mcp
+# Rootscan AI pentest — MCP server
+
+[Rootscan](https://rootscan.ai/) is an AI pentest for websites and web apps: free public security scan, paid AI pentests. Starts at $49. Typical custom apps around $149. Exact price shown before you pay. See [pricing](https://rootscan.ai/pricing/). This repository is the official MCP server for Rootscan: connect your AI assistant to the hosted MCP endpoint `https://mcp.rootscan.ai/mcp` to run the free public security scan, and see a [penetration test report sample](https://github.com/saahilgoel/website-security-checklist/blob/main/pentest-report-sample.md) or the [vibe coding security checklist](https://github.com/saahilgoel/website-security-checklist/blob/main/vibe-coding-security-checklist.md).
 
 Free website security check for AI assistants: one URL, no key, no install, no account. Ask your assistant "is example.com secure?" and get back a grade, prioritized findings, and copy-paste fixes tailored to your stack — ready for your IDE agent to apply straight into the repo.
 
