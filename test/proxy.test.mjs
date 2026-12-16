@@ -296,6 +296,7 @@ test("banned strings absent; required copy present", { timeout: 10000 }, async (
     "strix", "nvd", "github advisory", "wordfence",
     "in under a minute", "in seconds", "30 seconds",
     "per host", "per-host",
+    "one-time", "apply a fix", "apply the fix", "apply the fixes",
   ];
   const files = ["README.md", "server.json", "package.json", "glama.json", "LICENSE"];
   for (const f of files) {
@@ -305,6 +306,14 @@ test("banned strings absent; required copy present", { timeout: 10000 }, async (
     }
   }
   const readme = readFileSync(join(root, "README.md"), "utf8");
+  // The npm package `rootscan-mcp` is not published; README must not tell
+  // anyone to run or install it.
+  for (const b of ["npx -y rootscan-mcp", '"-y", "rootscan-mcp"', "npx rootscan-mcp"]) {
+    assert.ok(
+      !readme.toLowerCase().includes(b.toLowerCase()),
+      `unpublished-package instruction "${b}" found in README.md`
+    );
+  }
   assert.ok(
     readme.includes("Starts at $49. Typical custom apps around $149. Exact price shown before you pay."),
     "verbatim pricing line present"
@@ -323,7 +332,10 @@ test("metadata consistency and clean npm tarball", { timeout: 30000 }, async (t)
 
   assert.equal(pkg.mcpName, srv.name);
   assert.equal(pkg.version, srv.version);
-  assert.equal(srv.packages[0].version, pkg.version);
+  // server.json is remote-only since the registry publish (no npm package listed).
+  if (Array.isArray(srv.packages) && srv.packages.length) {
+    assert.equal(srv.packages[0].version, pkg.version);
+  }
   assert.ok(srv.description.length <= 100, "server.json description <= 100 chars");
 
   const deps = Object.keys(pkg.dependencies || {});

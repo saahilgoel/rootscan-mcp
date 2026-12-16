@@ -12,7 +12,7 @@ This package is an MIT-licensed open-source proxy; scan engine is hosted at mcp.
 https://mcp.rootscan.ai/mcp
 ```
 
-Streamable HTTP, no auth. Most clients can connect to this URL directly. The `rootscan-mcp` npm package exists for clients that can only launch a local stdio process.
+Streamable HTTP, no auth. Most clients connect to this URL directly. Clients that only support local stdio servers can use a stdio-to-remote bridge (see [stdio-only clients](#stdio-only-clients)).
 
 ## Install
 
@@ -71,13 +71,15 @@ url = "https://mcp.rootscan.ai/mcp"
 
 ### stdio-only clients
 
-For clients that can only launch a local command, run the proxy via npx:
+The recommended setup is the remote URL `https://mcp.rootscan.ai/mcp` (Streamable HTTP, no key). Use it directly wherever your client supports a remote MCP server.
+
+For clients that can only launch a local stdio command, bridge to the remote URL with [`mcp-remote`](https://www.npmjs.com/package/mcp-remote):
 
 ```json
-{"mcpServers":{"rootscan":{"command":"npx","args":["-y","rootscan-mcp"]}}}
+{"mcpServers":{"rootscan":{"command":"npx","args":["-y","mcp-remote","https://mcp.rootscan.ai/mcp"]}}}
 ```
 
-Set `ROOTSCAN_MCP_URL` to override the endpoint the proxy forwards to (defaults to `https://mcp.rootscan.ai/mcp`).
+Developers who prefer to run the proxy from this repository can clone it and run `node bin/rootscan-mcp.mjs` (stdio), which forwards to the hosted endpoint; set `ROOTSCAN_MCP_URL` to override that endpoint.
 
 ## Tools
 
@@ -106,7 +108,7 @@ The proxy forwards JSON-RPC messages between your client and mcp.rootscan.ai and
 
 ## License
 
-MIT. See [LICENSE](./LICENSE). Source: https://github.com/saahilgoel/rootscan-mcp. Learn more at https://rootscan.ai/mcp.
+MIT. See [LICENSE](./LICENSE). Source: https://github.com/saahilgoel/rootscan-mcp. Learn more at https://rootscan.ai/claude-code-security/.
 
 ## Glama
 
