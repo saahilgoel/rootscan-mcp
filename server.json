@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.saahilgoel/rootscan-mcp",
-  "title": "Rootscan Site Check",
-  "description": "Free pentest MCP server: website security scan for Claude Code, Cursor, ChatGPT. No key needed.",
-  "version": "0.1.0",
-  "websiteUrl": "https://rootscan.ai",
+  "title": "Rootscan free website security check",
+  "description": "Free passive website security scan; pentest handoff needs ownership verification. No key.",
+  "version": "0.1.1",
+  "websiteUrl": "https://rootscan.ai/claude-code-security/",
   "repository": {
     "url": "https://github.com/saahilgoel/rootscan-mcp",
     "source": "github"
