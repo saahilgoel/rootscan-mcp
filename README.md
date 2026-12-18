@@ -1,4 +1,6 @@
 # Rootscan AI pentest — MCP server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-saahilgoel-rootscan-mcp-2dfa3467/badge.svg)](https://www.tensorblock.co/mcp/servers/github-saahilgoel-rootscan-mcp-2dfa3467)
+
 
 [Rootscan](https://rootscan.ai/) is an AI pentest for websites and web apps: free public security scan, paid AI pentests. Starts at $49. Typical custom apps around $149. Exact price shown before you pay. See [pricing](https://rootscan.ai/pricing/). This repository is the official MCP server for Rootscan: connect your AI assistant to the hosted MCP endpoint `https://mcp.rootscan.ai/mcp` to run the free public security scan, and see a [penetration test report sample](https://github.com/saahilgoel/website-security-checklist/blob/main/pentest-report-sample.md) or the [vibe coding security checklist](https://github.com/saahilgoel/website-security-checklist/blob/main/vibe-coding-security-checklist.md).
 
