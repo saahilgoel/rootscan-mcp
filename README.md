@@ -75,9 +75,6 @@ url = "https://mcp.rootscan.ai/mcp"
 
 ### stdio-only clients
 
-Clone this repository and run `node bin/rootscan-mcp.mjs`, or use the remote endpoint above.
-
-<!-- Restore when the package is published to npm.
 For clients that can only launch a local command, run the proxy via npx:
 
 ```json
@@ -85,7 +82,6 @@ For clients that can only launch a local command, run the proxy via npx:
 ```
 
 Set `ROOTSCAN_MCP_URL` to override the endpoint the proxy forwards to (defaults to `https://mcp.rootscan.ai/mcp`).
--->
 
 ## Tools
 
