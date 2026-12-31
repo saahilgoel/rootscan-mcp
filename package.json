@@ -1,6 +1,6 @@
 {
   "name": "rootscan-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "stdio proxy to the hosted Rootscan free website security check MCP server (https://mcp.rootscan.ai/mcp)",
   "license": "MIT",
   "mcpName": "io.github.saahilgoel/rootscan-mcp",

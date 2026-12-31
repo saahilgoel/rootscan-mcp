@@ -323,7 +323,10 @@ test("metadata consistency and clean npm tarball", { timeout: 30000 }, async (t)
 
   assert.equal(pkg.mcpName, srv.name);
   assert.equal(pkg.version, srv.version);
-  assert.equal(srv.packages[0].version, pkg.version);
+  // server.json is remote-only since the registry publish (no npm package listed).
+  if (Array.isArray(srv.packages) && srv.packages.length) {
+    assert.equal(srv.packages[0].version, pkg.version);
+  }
   assert.ok(srv.description.length <= 100, "server.json description <= 100 chars");
 
   const deps = Object.keys(pkg.dependencies || {});
